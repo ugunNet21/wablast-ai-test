@@ -31,4 +31,13 @@ curl -X POST http://localhost:3000/blast \
            { "phone": "6281234567890", "name": "Budi" }
          ]
        }'
+
+curl -X POST http://localhost:3000/blast \
+   -H "Content-Type: application/json" \
+   -d '{
+         "topic": "Promo Domain .ID Murah",
+         "targets": [
+           { "phone": "6282320163626", "name": "Awan" }
+         ]
+       }'
 ```

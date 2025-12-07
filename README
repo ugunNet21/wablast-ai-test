@@ -1,0 +1,34 @@
+## About
+
+## Install
+
+```bash
+npm init -y
+npm install fastify @whiskeysockets/baileys pino qrcode-terminal ollama
+npm install dotenv mysql2
+npm install --save-dev nodemon
+
+```
+
+## Setup db
+
+```bash
+node setup-db.js
+```
+
+## Curl
+```bash
+curl -X POST http://localhost:3000/blast \
+   -H "Content-Type: application/json" \
+   -d '{ "numbers": ["6282320163626"], "topic": "Promo Cloud Server Murah" }'
+
+curl -X POST http://localhost:3000/blast \
+   -H "Content-Type: application/json" \
+   -d '{
+         "topic": "Diskon Hosting Akhir Tahun",
+         "targets": [
+           { "phone": "6282320163626", "name": "Awan" },
+           { "phone": "6281234567890", "name": "Budi" }
+         ]
+       }'
+```

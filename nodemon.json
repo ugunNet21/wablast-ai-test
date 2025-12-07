@@ -1,0 +1,5 @@
+{
+  "ignore": ["auth_info_baileys/*", "node_modules/*", "*.log"],
+  "watch": ["server.js", "src/", ".env"],
+  "ext": "js,json"
+}
